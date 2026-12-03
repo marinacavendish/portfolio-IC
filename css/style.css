@@ -1,0 +1,166 @@
+:root { /* cores q eu uso */
+    --cream: #F7F4D5;
+    --green: #0A3323;
+    --olive: #839958;
+    --blue: #105666;
+}
+
+
+body { /* definindo o corpo*/
+    background-color: var(--cream);
+    color: var(--green);
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* somente titulos com fonte diferente */
+h1, h2, h3 {
+    font-family: "Berkshire Swash", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+header {
+    background-color: var(--green);
+    color: var(--cream);
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: var(--cream);
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: var(--olive);
+}
+
+main {
+    padding: 60px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h2 {
+    font-size: 36px;
+}
+
+/* Caixas de cor */
+.caixa.amarelo {
+    background-color: var(--olive);
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.caixa h3 {
+    margin-top: 0;
+}
+
+/* Etiquetas de habilidades */
+.etiqueta {
+    display: inline-block;
+    background-color: var(--green);
+    color: var(--cream);
+    padding: 6px 16px;
+    border-radius: 20px;
+    margin: 4px 4px 4px 0;
+    font-size: 14px;
+}
+
+/* Botão */
+button {
+    background-color: var(--olive);
+    color: var(--green);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+footer {
+    background-color: var(--green);
+    color: var(--cream);
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+/* cores da pagina inicial  */
+.faixa {
+    padding: 60px 20px;
+}
+
+.conteudo {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.duas-colunas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+}
+
+.duas-colunas > div {
+    flex: 1;
+    min-width: 260px;
+}
+.faixa.amarelo { background-color: var(--olive); }
+
+/* fotos */
+.foto {
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 8px solid var(--olive);
+    background-color: var(--cream);
+    object-position: center 20%;
+}
+/*foto do projeto*/
+.foto-projeto {
+    width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    background-color: var(--cream);
+}
+
+/* a foto da página About fica à direita do texto */
+main .foto {
+    float: right;
+    margin: 0 0 20px 20px;
+    width: 200px;
+    height: 200px;
+}
+.fotos { 
+    display: flex; gap: 10px; margin-bottom: 15px; 
+}
+.fotos .foto-projeto { 
+    flex: 1; min-width: 0; 
+}
+main a {
+    color: var(--green);
+}
+
+main a:hover {
+    color: var(--blue);
+}
